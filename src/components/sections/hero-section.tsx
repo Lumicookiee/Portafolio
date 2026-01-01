@@ -63,7 +63,7 @@ export default function HeroSection() {
           </h1>
           <AnimatedSubtitle />
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:mx-0">
-            Un apasionado desarrollador con experiencia en la creación de aplicaciones web modernas y soluciones de datos escalables.
+            Desarrollador de software enfocado en backend, bases de datos y arquitectura de sistemas, con experiencia en aplicaciones web modernas y soluciones escalables.
           </p>
           <div className="flex justify-center gap-4 lg:justify-start">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
