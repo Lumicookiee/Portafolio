@@ -59,7 +59,7 @@ export default function HeroSection() {
       <div className="container grid items-center justify-center gap-12 px-4 text-center md:px-6 lg:grid-cols-2 lg:text-left">
         <div className="space-y-4">
           <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl font-headline">
-            [Tu Nombre]
+            Meyel Cordoba
           </h1>
           <AnimatedSubtitle />
           <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl/relaxed lg:mx-0">

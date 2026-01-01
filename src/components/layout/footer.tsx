@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="flex items-center gap-2">
             <Code2 className="h-5 w-5 text-primary"/>
             <p className="text-sm text-muted-foreground">
-                &copy; {currentYear} [Tu Nombre]. Todos los derechos reservados.
+                &copy; {currentYear} Meyel Cordoba. Todos los derechos reservados.
             </p>
         </div>
       </div>
