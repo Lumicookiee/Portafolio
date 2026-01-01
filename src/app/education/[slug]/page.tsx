@@ -4,7 +4,7 @@ import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, BookOpen, Calendar, ShieldCheck } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, Download, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
@@ -88,10 +88,16 @@ export default function EducationDetailPage({ params }: Props) {
                 </div>
               </div>
 
-               <div className="mt-12 text-center">
+               <div className="mt-12 flex justify-center gap-4">
                     <Button asChild>
                         <a href={educationItem.credentialUrl} target="_blank" rel="noopener noreferrer">
                            Ver Credencial Externa
+                        </a>
+                    </Button>
+                    <Button asChild variant="outline">
+                        <a href={educationItem.credentialUrl} download>
+                           <Download className="mr-2 h-4 w-4" />
+                           Descargar Título
                         </a>
                     </Button>
                 </div>
