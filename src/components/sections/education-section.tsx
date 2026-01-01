@@ -1,34 +1,18 @@
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Award, GraduationCap } from "lucide-react";
+import { Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const educationData = [
   {
-    institution: "Universidad de la Tecnología",
-    logoId: "institution-1",
-    degree: "Grado en Ingeniería de Software",
-    year: "2018 - 2022",
-    credentialUrl: "#",
-    type: "degree"
-  },
-  {
-    institution: "CertiPro Academy",
-    logoId: "institution-2",
-    degree: "Certificación Profesional en Cloud",
-    year: "2023",
-    credentialUrl: "#",
-    type: "cert"
-  },
-  {
-    institution: "Data Masters",
-    logoId: "institution-3",
-    degree: "Especialización en Big Data",
+    institution: "Google",
+    logoId: "institution-google",
+    degree: "Foundations of Cybersecurity",
     year: "2024",
     credentialUrl: "#",
     type: "cert"
-  },
+  }
 ];
 
 export default function EducationSection() {
@@ -43,11 +27,11 @@ export default function EducationSection() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 py-12 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mx-auto grid max-w-5xl justify-center grid-cols-1 gap-6 py-12 sm:grid-cols-1 lg:grid-cols-1">
           {educationData.map((item, index) => {
             const logo = PlaceHolderImages.find(p => p.id === item.logoId);
             return (
-              <Card key={index} className="flex flex-col overflow-hidden hover:shadow-lg hover:shadow-primary/20 transition-shadow duration-300">
+              <Card key={index} className="flex flex-col overflow-hidden hover:shadow-lg hover:shadow-primary/20 transition-shadow duration-300 max-w-sm">
                 <CardHeader className="flex flex-row items-center gap-4">
                   {logo && (
                     <Image
@@ -66,7 +50,7 @@ export default function EducationSection() {
                 </CardHeader>
                 <CardContent className="flex flex-col flex-grow justify-between">
                     <div className="flex items-center text-sm text-muted-foreground mb-4">
-                        {item.type === 'degree' ? <GraduationCap className="mr-2 h-4 w-4" /> : <Award className="mr-2 h-4 w-4" />}
+                        <Award className="mr-2 h-4 w-4" />
                         <span>{item.year}</span>
                     </div>
                   <Button asChild variant="outline" className="w-full">
