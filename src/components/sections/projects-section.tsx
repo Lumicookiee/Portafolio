@@ -7,26 +7,10 @@ import { Badge } from "@/components/ui/badge";
 
 const projectsData = [
   {
-    title: "Plataforma de E-commerce",
-    description: "Una plataforma de comercio electrónico completa con gestión de productos, carrito de compras y pasarela de pago.",
+    title: "📌 Portafolio Personal (este sitio)",
+    description: "Desarrollo de mi portafolio personal como aplicación web moderna, con enfoque en rendimiento, seguridad y arquitectura limpia. Implementa tecnologías modernas y sirve como vitrina de proyectos, habilidades y experiencia técnica.",
     imageId: "project-1",
-    tags: ["Next.js", "TypeScript", "Stripe"],
-    liveUrl: "#",
-    repoUrl: "#",
-  },
-  {
-    title: "Dashboard de Análisis",
-    description: "Un dashboard interactivo para visualizar datos complejos, con filtros dinámicos y exportación de informes.",
-    imageId: "project-2",
-    tags: ["React", "D3.js", "Node.js"],
-    liveUrl: "#",
-    repoUrl: "#",
-  },
-  {
-    title: "Aplicación de Chat en Tiempo Real",
-    description: "Una aplicación de mensajería instantánea construida con WebSockets para una comunicación fluida y en tiempo real.",
-    imageId: "project-3",
-    tags: ["Python", "FastAPI", "WebSockets"],
+    tags: ["React", "Next.js", "TypeScript", "Node.js", "Arquitectura", "Seguridad Web", "Performance", "UX"],
     liveUrl: "#",
     repoUrl: "#",
   },
@@ -40,7 +24,7 @@ export default function ProjectsSection() {
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Proyectos Destacados</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Una selección de proyectos que demuestran mi pasión por el desarrollo y la resolución de problemas.
+              Una selección de proyectos que demuestran mi experiencia en desarrollo de software, ciberseguridad y resolución de problemas técnicos.
             </p>
           </div>
         </div>
@@ -73,11 +57,6 @@ export default function ProjectsSection() {
                     </div>
                   </CardContent>
                   <div className="flex flex-col sm:flex-row gap-4 px-6 pb-6">
-                    <Button asChild className="flex-1 bg-accent text-accent-foreground hover:bg-accent/90">
-                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
-                        <ExternalLink className="mr-2 h-4 w-4" /> Ver Demo
-                      </a>
-                    </Button>
                     <Button asChild variant="outline" className="flex-1">
                       <a href={project.repoUrl} target="_blank" rel="noopener noreferrer">
                         <Github className="mr-2 h-4 w-4" /> Código Fuente
