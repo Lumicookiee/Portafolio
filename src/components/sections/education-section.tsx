@@ -1,19 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Award } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { educationData } from "@/data/education";
 
-const educationData = [
-  {
-    institution: "Google",
-    logoId: "institution-google",
-    degree: "Foundations of Cybersecurity",
-    year: "2024",
-    credentialUrl: "#",
-    type: "cert"
-  }
-];
 
 export default function EducationSection() {
   return (
@@ -54,9 +46,9 @@ export default function EducationSection() {
                         <span>{item.year}</span>
                     </div>
                   <Button asChild variant="outline" className="w-full">
-                    <a href={item.credentialUrl} target="_blank" rel="noopener noreferrer">
+                    <Link href={`/education/${item.slug}`}>
                       Ver Credencial
-                    </a>
+                    </Link>
                   </Button>
                 </CardContent>
               </Card>
