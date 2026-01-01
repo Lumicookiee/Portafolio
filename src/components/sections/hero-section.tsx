@@ -7,7 +7,16 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import React, { useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 
-const subtitles = ["Entusiasta de la IA", "Enfoque en Ingeniería de Datos", "Backend & APIs", "Desarrollo Full Stack"];
+const subtitles = [
+    "Entusiasta de la IA",
+    "Enfoque en Ingeniería de Datos",
+    "Backend & APIs",
+    "Sistemas y Automatización",
+    "Infraestructura y Servidores",
+    "Arquitectura de Software",
+    "Desarrollo Full Stack",
+    "Data & AI Driven Development"
+];
 const profileImage = PlaceHolderImages.find(p => p.id === 'profile-picture');
 
 const AnimatedSubtitle = () => {
