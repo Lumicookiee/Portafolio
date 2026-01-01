@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { Github, Linkedin } from "lucide-react";
+import { Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import React, { useState, useEffect } from "react";
@@ -72,11 +72,6 @@ export default function HeroSection() {
             <Button asChild variant="outline" size="icon" aria-label="GitHub">
               <a href="https://github.com" target="_blank" rel="noopener noreferrer">
                 <Github />
-              </a>
-            </Button>
-            <Button asChild variant="outline" size="icon" aria-label="LinkedIn">
-               <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-                <Linkedin />
               </a>
             </Button>
           </div>
