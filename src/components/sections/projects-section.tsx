@@ -10,7 +10,7 @@ const projectsData = [
     title: "📌 Portafolio Personal (este sitio)",
     description: "Desarrollo de mi portafolio personal como aplicación web moderna, con enfoque en rendimiento, seguridad y arquitectura limpia. Implementa tecnologías modernas y sirve como vitrina de proyectos, habilidades y experiencia técnica.",
     imageId: "project-1",
-    tags: ["React", "Next.js", "TypeScript", "Node.js", "Arquitectura", "Seguridad Web", "Performance", "UX"],
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "ShadCN UI", "Arquitectura", "Performance", "UX"],
     liveUrl: "#",
     repoUrl: "#",
   },
